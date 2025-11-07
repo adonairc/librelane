@@ -59,6 +59,14 @@ pyfakefs = ">=5.2.3,<6"
 pillow = ">=10.0.1,<11"
 
 
+[tool.poetry.group.worker]
+optional = true
+
+[tool.poetry.group.worker.dependencies]
+celery = ">=5.3.0,<6"
+redis = ">=4.5.0,<6"
+
+
 [tool.poetry.scripts]
 openlane = "librelane.__main__:cli"
 librelane = "librelane.__main__:cli"

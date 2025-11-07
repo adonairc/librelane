@@ -1,0 +1,13 @@
+# LibreLane Celery Worker Dependencies
+# Install with: pip install -r requirements.txt
+
+celery>=5.3.0,<6
+redis>=4.5.0,<6
+
+# Optional: For monitoring
+# flower>=2.0.0
+
+# Optional: For a6hub integration example
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+# pydantic>=2.0.0
